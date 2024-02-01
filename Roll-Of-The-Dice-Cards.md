@@ -7,6 +7,9 @@ The Roll Of The Dice card introduces a unique gameplay mechanic where players re
 
 This card represents the worst outcome possible from the "Roll Of The Dice" mechanic. When drawn, players experience significant decreases in various attributes, posing a formidable challenge.
 
+**Description:**
+- You roll the dice, and as fate would have it, it comes to a rest on the number '1'.
+
 **Stats:**
 - Decrease Health by 25%
 - Reduce Movement Speed by 25%
@@ -19,6 +22,9 @@ This card represents the worst outcome possible from the "Roll Of The Dice" mech
 
 The Struggle for Survival card presents players with a formidable but manageable obstacle. While challenging, it requires players to adapt and persevere to overcome its effects.
 
+**Description:**
+- You roll the dice, and as fate would have it, it comes to a rest on the number '2'.
+
 **Stats:**
 - Decrease Health by 15%
 - Reduce Movement Speed by 15%
@@ -29,6 +35,9 @@ The Struggle for Survival card presents players with a formidable but manageable
 ## Steady Gains (Number: 3)
 
 Steady Gains provide a fortunate turn of events, offering players significant boosts to various attributes, empowering them to seize opportunities and press forward with renewed strength.
+
+**Description:**
+- You roll the dice, and as fate would have it, it comes to a rest on the number '3'.
 
 **Stats:**
 - Increase Health by 25%
@@ -41,6 +50,9 @@ Steady Gains provide a fortunate turn of events, offering players significant bo
 
 Fortunate Turn heralds a significant boon for players, granting remarkable surges in power and resilience, capable of drastically altering the course of gameplay.
 
+**Description:**
+- You roll the dice, and as fate would have it, it comes to a rest on the number '4'.
+
 **Stats:**
 - Increase Health by 50%
 - Boost Movement Speed by 15%
@@ -51,6 +63,9 @@ Fortunate Turn heralds a significant boon for players, granting remarkable surge
 ## Excellent Fortune (Number: 5)
 
 Excellent Fortune represents an extraordinary stroke of luck, providing unparalleled boosts to capabilities and resources, swiftly tipping the scales in the player's favor.
+
+**Description:**
+- You roll the dice, and as fate would have it, it comes to a rest on the number '5'.
 
 **Stats:**
 - Increase Health by 85%
@@ -63,6 +78,9 @@ Excellent Fortune represents an extraordinary stroke of luck, providing unparall
 ## Unprecedented Luck (Number: 6)
 
 Unprecedented Luck grants players unparalleled advantages, endowing them with extraordinary power and resilience beyond imagination, capable of swiftly turning the tide of any battle.
+
+**Description:**
+- You roll the dice, and as fate would have it, it comes to a rest on the number '6'.
 
 **Stats:**
 - Double Health (+100%)
