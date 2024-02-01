@@ -1,3 +1,4 @@
+## Roll Of The Dice Card Mechanics
 The Roll Of The Dice card introduces a unique gameplay mechanic where players receive a random dice card ranging from 1 to 6. These dice cards offer various effects, ranging from beneficial to detrimental, depending on the number rolled. This element of chance adds excitement and strategic depth to gameplay, injecting unpredictability and requiring players to weigh the potential risks and rewards associated with each roll.
 
 ## Cards
