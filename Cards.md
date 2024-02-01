@@ -11,6 +11,7 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 - Stats Reset To Base When you die
 
 **Limit:** 1
+**Rarity:** Uncommon
 
 ## Eternal Resilience
 
@@ -25,6 +26,7 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 - Soulstreak class
 
 **Limit:** 2
+**Rarity:** Common
 
 ## Soulstealer Embrace
 
@@ -40,6 +42,7 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 - Soulstreak class
 
 **Limit:** 1
+**Rarity:** Uncommon
 
 ## Soul Barrier
 
@@ -58,6 +61,7 @@ This card adds an ability that creates armor when you block, with armor of type 
 - Soulstreak class
 
 **Limit:** 1
+**Rarity:** Rare
 
 ### Soul Barrier Enhancement
 
@@ -72,6 +76,7 @@ This card enhances your soul barrier by adding percentage regeneration to your a
 
 
 **Limit:** 2
+**Rarity:** Uncommon
 
 ## Soul Drain
 
@@ -85,6 +90,7 @@ This card adds a field that damages nearby enemies, with the damage based on you
 - -20% Damage
 
 **Limit:** 1
+**Rarity:** Rare
 
 ### Soul Drain Enhancement
 
@@ -96,6 +102,7 @@ This card adds a field that damages nearby enemies, with the damage based on you
 +10% Damage
 
 **Limit:** 2
+**Rarity:** Uncommon
 
 # Roll Of The Dice
 
@@ -108,6 +115,7 @@ The Roll Of The Dice card introduces a unique gameplay mechanic where players re
 - None
 
 **Limit:** Unlimited
+**Rarity:** Uncommon
 
 ## Misfortune Strikes
 
@@ -125,6 +133,7 @@ This card represents the worst outcome possible from the "Roll Of The Dice" mech
 - -25% Attack Speed
 
 **Limit:** Unlimited
+**Rarity:** Uncommon
  
 ## Struggle for Survival
 
@@ -141,6 +150,7 @@ The Struggle for Survival card presents players with a formidable but manageable
 - -1 Ammo
 
 **Limit:** Unlimited
+**Rarity:** Uncommon
 
 ## Steady Gains
 
@@ -157,6 +167,7 @@ Steady Gains provide a fortunate turn of events, offering players significant bo
 - +2 ammo
 
 **Limit:** Unlimited
+**Rarity:** Uncommon
 
 ## Fortunate Turn
 
@@ -173,6 +184,7 @@ Fortunate Turn heralds a significant boon for players, granting remarkable surge
 - +4 ammo
 
 **Limit:** Unlimited
+**Rarity:** Uncommon
 
 ## Excellent Fortune
 
@@ -190,6 +202,7 @@ Excellent Fortune represents an extraordinary stroke of luck, providing unparall
 - +20% Attack Speed
 
 **Limit:** Unlimited
+**Rarity:** Uncommon
 
 ## Unprecedented Luck
 
