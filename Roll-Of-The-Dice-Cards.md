@@ -1,9 +1,9 @@
-## Roll Of The Dice Card Mechanics
+# Roll Of The Dice Card Mechanics
 The Roll Of The Dice card introduces a unique gameplay mechanic where players receive a random dice card ranging from 1 to 6. These dice cards offer various effects, ranging from beneficial to detrimental, depending on the number rolled. This element of chance adds excitement and strategic depth to gameplay, injecting unpredictability and requiring players to weigh the potential risks and rewards associated with each roll.
 
-## Cards
+# Cards
 
-### Misfortune Strikes (Number: 1)
+## Misfortune Strikes (Number: 1)
 
 This card represents the worst outcome possible from the "Roll Of The Dice" mechanic. When drawn, players experience significant decreases in various attributes, posing a formidable challenge.
 
@@ -15,7 +15,7 @@ This card represents the worst outcome possible from the "Roll Of The Dice" mech
 - Reduce Ammo by 3
 - Decrease Attack Speed by 25%
 
-### Struggle for Survival (Number: 2)
+## Struggle for Survival (Number: 2)
 
 The Struggle for Survival card presents players with a formidable but manageable obstacle. While challenging, it requires players to adapt and persevere to overcome its effects.
 
@@ -26,7 +26,7 @@ The Struggle for Survival card presents players with a formidable but manageable
 - Increase Block Cooldown by 25%
 - Reduce Ammo by 1
 
-### Steady Gains (Number: 3)
+## Steady Gains (Number: 3)
 
 Steady Gains provide a fortunate turn of events, offering players significant boosts to various attributes, empowering them to seize opportunities and press forward with renewed strength.
 
@@ -37,7 +37,7 @@ Steady Gains provide a fortunate turn of events, offering players significant bo
 - Decrease Block Cooldown by 15%
 - Gain 2 additional ammo
 
-### Fortunate Turn (Number: 4)
+## Fortunate Turn (Number: 4)
 
 Fortunate Turn heralds a significant boon for players, granting remarkable surges in power and resilience, capable of drastically altering the course of gameplay.
 
@@ -48,7 +48,7 @@ Fortunate Turn heralds a significant boon for players, granting remarkable surge
 - Decrease Block Cooldown by 20%
 - Gain 4 additional ammo
 
-### Excellent Fortune (Number: 5)
+## Excellent Fortune (Number: 5)
 
 Excellent Fortune represents an extraordinary stroke of luck, providing unparalleled boosts to capabilities and resources, swiftly tipping the scales in the player's favor.
 
@@ -60,7 +60,7 @@ Excellent Fortune represents an extraordinary stroke of luck, providing unparall
 - Gain 6 additional ammo
 - Increase Attack Speed by 20%
 
-### Unprecedented Luck (Number: 6)
+## Unprecedented Luck (Number: 6)
 
 Unprecedented Luck grants players unparalleled advantages, endowing them with extraordinary power and resilience beyond imagination, capable of swiftly turning the tide of any battle.
 
