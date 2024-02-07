@@ -62,7 +62,7 @@ This card adds an ability that creates armor when you block, with armor of type 
 - Create a soul barrier when you block; your soul barrier grows in health with more souls.
 
 **Stats:**
-- +50% * (souls + 1) Soul Armor
+- 50% * (souls + 1) Soul Armor
 - 10 Seconds Ability Cooldown
 - +50% Block Cooldown
 
