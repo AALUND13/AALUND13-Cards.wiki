@@ -55,14 +55,14 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 
 ## Soul Barrier
 
-This card adds an ability that creates armor when you block, with armor of type "Soul." The health of the armor is based on the formula `+50% MaxHP * (souls + 1)`. Once the armor's health points reach 0, the maximum armor will be set to 0. By picking this card, you are locked out of the Soul Drain path and unlock the Soul Barrier path.
+This card adds an ability that creates armor when you block, with armor of type "Soul." The health of the armor is based on the formula `50% MaxHP * (souls + 1)`. Once the armor's health points reach 0, the maximum armor will be set to 0. By picking this card, you are locked out of the Soul Drain path and unlock the Soul Barrier path.
 
 
 **Description:**
 - Create a soul barrier when you block; your soul barrier grows in health with more souls.
 
 **Stats:**
-- 50% * (souls + 1) Soul Armor
+- +50% * (souls + 1) Soul Armor
 - 10 Seconds Ability Cooldown
 - +50% Block Cooldown
 
