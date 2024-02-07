@@ -14,6 +14,8 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 
 **Rarity:** Uncommon
 
+![Screenshot 2024-02-07 171558](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/51ecf8e9-38d6-4f07-9a40-23559f28569e)
+
 ## Eternal Resilience
 
 **Description:**
@@ -29,6 +31,8 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 **Limit:** 2
 
 **Rarity:** Common
+
+![Screenshot 2024-02-07 171350](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/0a24749d-0578-4adf-b356-df002ae6ca8a)
 
 ## Soulstealer Embrace
 
@@ -46,6 +50,8 @@ The Soulstreak card unlocks the Soulstreak class, providing access to unique cla
 **Limit:** 1
 
 **Rarity:** Uncommon
+
+![Screenshot 2024-02-07 171549](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/5e368ec3-2c09-48e8-a2ff-dae183032efd)
 
 ## Soul Barrier
 
@@ -67,6 +73,8 @@ This card adds an ability that creates armor when you block, with armor of type 
 
 **Rarity:** Rare
 
+![Screenshot 2024-02-07 171512](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/05fbd6cd-f20e-4e2a-a5b3-37afeecef5e5)
+
 ### Soul Barrier Enhancement
 
 This card enhances your soul barrier by adding percentage regeneration to your armor.
@@ -78,6 +86,7 @@ This card enhances your soul barrier by adding percentage regeneration to your a
 - +8% Soul Armor Regen
 - +20% Health
 
+![Screenshot 2024-02-07 171521](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/de27ad53-48b2-4676-b045-6c84b535374c)
 
 **Limit:** 2
 
@@ -98,6 +107,8 @@ This card adds a field that damages nearby enemies, with the damage based on you
 
 **Rarity:** Rare
 
+![Screenshot 2024-02-07 171531](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/20e0f078-4ac0-427a-ac5d-2657aeaa346d)
+
 ### Soul Drain Enhancement
 
 **Description:**
@@ -110,6 +121,8 @@ This card adds a field that damages nearby enemies, with the damage based on you
 **Limit:** 2
 
 **Rarity:** Uncommon
+
+![Screenshot 2024-02-07 171538](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/e770ce5c-f6a1-4874-a652-c91f6f0f4759)
 
 # Roll Of The Dice
 
@@ -124,6 +137,8 @@ The Roll Of The Dice card introduces a unique gameplay mechanic where players re
 **Limit:** Unlimited
 
 **Rarity:** Uncommon
+
+![Screenshot 2024-02-07 171457](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/cb616424-348d-46cd-89d2-08f82480de72)
 
 ## Misfortune Strikes
 
@@ -144,6 +159,8 @@ This card represents the worst outcome possible from the "Roll Of The Dice" mech
 
 **Rarity:** Uncommon
  
+![Screenshot 2024-02-07 171430](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/397bd206-e6a6-4c19-bcd9-1d839189c0bd)
+
 ## Struggle for Survival
 
 The Struggle for Survival card presents players with a formidable but manageable obstacle. While challenging, it requires players to adapt and persevere to overcome its effects.
@@ -161,6 +178,8 @@ The Struggle for Survival card presents players with a formidable but manageable
 **Limit:** Unlimited
 
 **Rarity:** Uncommon
+
+![Screenshot 2024-02-07 171630](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/0e009a6a-b273-4bea-9070-0a9ef0f57ebe)
 
 ## Steady Gains
 
@@ -180,6 +199,8 @@ Steady Gains provide a fortunate turn of events, offering players significant bo
 
 **Rarity:** Uncommon
 
+![Screenshot 2024-02-07 171621](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/816dc10a-0f93-45f1-b839-b58e9777bc92)
+
 ## Fortunate Turn
 
 Fortunate Turn heralds a significant boon for players, granting remarkable surges in power and resilience, capable of drastically altering the course of gameplay.
@@ -197,6 +218,8 @@ Fortunate Turn heralds a significant boon for players, granting remarkable surge
 **Limit:** Unlimited
 
 **Rarity:** Uncommon
+
+![Screenshot 2024-02-07 171421](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/e470a4ad-990c-4124-a5df-9db032e735a8)
 
 ## Excellent Fortune
 
@@ -217,6 +240,8 @@ Excellent Fortune represents an extraordinary stroke of luck, providing unparall
 
 **Rarity:** Uncommon
 
+![Screenshot 2024-02-07 171408](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/119e2a2d-35c7-440e-b4c2-c526d307d2e9)
+
 ## Unprecedented Luck
 
 Unprecedented Luck grants players unparalleled advantages, endowing them with extraordinary power and resilience beyond imagination, capable of swiftly turning the tide of any battle.
@@ -236,6 +261,8 @@ Unprecedented Luck grants players unparalleled advantages, endowing them with ex
 
 **Rarity:** Uncommon
 
+![Screenshot 2024-02-07 172738](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/885a1a1f-e75d-4779-a322-8d4db6b0e713)
+
 # Numb
 
 This cards will make your damage be delay
@@ -250,3 +277,5 @@ This cards will make your damage be delay
 **Limit:** Unlimited
 
 **Rarity:** Uncommon
+
+![Screenshot 2024-02-07 171445](https://github.com/AALUND13/AALUND13-Cards/assets/58748165/ede54970-9947-41a2-b536-919d8ec1cd11)
