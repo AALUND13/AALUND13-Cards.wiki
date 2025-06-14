@@ -1,3 +1,5 @@
+# THIS PAGE IS NOT UP TO DATE, SOME CARDS HAVE BE ADDED OR CHANGE SINCE IT WAS LAST UPDATE
+
 # Soulstreak
 
 The Soulstreak card unlocks the Soulstreak class, providing access to unique class cards.
